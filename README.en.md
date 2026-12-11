@@ -1,97 +1,191 @@
-# VisionMPV · Dolby Vision player for every platform
+<div align="center">
 
-**Language**: [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · English
+<img src="screenshots/logo.png" width="96" alt="VisionMPV icon">
 
-A media player made for TVs, projectors and home theaters, on computers, phones, tablets and TVs alike: **Windows, macOS (Apple silicon / Intel), Android phones / tablets, iOS and Android TV**, plus a Linux test build (AppImage). Built on mpv, it focuses on Dolby Vision, HDR, Blu-ray discs and Dolby Atmos; your library becomes a poster wall you can drive with a remote, keyboard and mouse, or your phone. Free to use.
+# VisionMPV
 
-> Current release: **v1.38.20** (Windows, macOS, Android, Android TV, Apple TV, Linux test build; iOS stays on v1.38.13). This repository only publishes the app's introduction and installers; the source code is planned to be tidied up and uploaded later. No open-source license is attached yet; how the software and its assets may be used is subject to the author's later statement.
+**A home-theater player for every screen in the house**
+
+Dolby Vision · HDR · Dolby Atmos · Poster wall · Cloud drives / NAS / media servers
+
+[![Latest release](https://img.shields.io/github/v/release/sunweike/VisionMPV?label=release&color=4f7cff)](../../releases)
+[![Downloads](https://img.shields.io/github/downloads/sunweike/VisionMPV/total?label=downloads&color=2ea44f)](../../releases)
+[![Stars](https://img.shields.io/github/stars/sunweike/VisionMPV?label=Stars&color=f5b400)](../../stargazers)
+[![Free](https://img.shields.io/badge/price-free-26a269)](#download)
+<br>
+[![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20macOS%20%7C%20Android%20%7C%20iOS%20%7C%20Apple%20TV%20%7C%20Android%20TV-6f42c1)](#platforms)
+[![TestFlight](https://img.shields.io/badge/TestFlight-iPhone%20%2F%20Apple%20TV-0d96f6?logo=apple&logoColor=white)](https://testflight.apple.com/join/upbqMNuP)
+[![QQ group](https://img.shields.io/badge/QQ%20group-1134179548-12b7f5?logo=tencentqq&logoColor=white)](https://qm.qq.com/q/QxBn8Zl2Eu)
+
+[简体中文](README.md) · [繁體中文](README.zh-Hant.md) · **English**
+
+[Website](https://mpv.xiuzhentang.com/?lang=en) · [Download](#download) · [User guide](https://mpv.xiuzhentang.com/guide?lang=en) · [Features](docs/功能介绍.en.md) · [Community](#community)
+
+<img src="screenshots/hero.jpg" width="100%" alt="VisionMPV on a PC, an Apple TV and a phone">
+
+</div>
+
+VisionMPV is a home-theater player built on mpv, and it is **free to use**. It runs on computers, TVs and phones: **Windows, macOS (Apple silicon / Intel), Android TV, Apple TV, iPhone / iPad and Android phones / tablets**, and an Xbox version is in Microsoft Store review. It turns the films at home into a poster wall and plays them with the best picture and sound your setup allows; drive it with a remote, keyboard and mouse, or your phone. Every platform shares one version number and keeps getting updates.
+
+> Current release: **v1.38.20** (Windows, macOS; see [Download](#download) for the phone and TV apps). This repository only publishes the app's introduction and installers; the source code is planned to be tidied up and uploaded later. No open-source license is attached yet; how the software and its assets may be used is subject to the author's later statement.
 >
 > The interface is available in Simplified Chinese, Traditional Chinese and English. Some online services it works with (certain cloud drives, subtitle sites and danmaku sources) are mainly used in mainland China.
->
-> **Beta QQ group: 1134179548** ([join](https://qm.qq.com/q/QIf2d5pU4Y)) — new features land there first; report problems right in the group. See [Beta group](#beta-group).
 
-## Main features
+## Highlights
 
-**Turn the films at home into a poster wall, then play them with the best picture and sound.** The PC version has everything; the phone, tablet and TV versions play on their own and can also connect to the PC to share its library and act as remotes. Items marked “PC” are on Windows and macOS only; “Windows” means Windows only.
+| | |
+| --- | --- |
+| **Dolby Vision** | Dual-layer Profile 7 FEL is composited on the device by the VisionMPV CB1 Dolby Cinema engine, keeping L2 / L8 dynamic metadata and cropping black bars from L5; single-layer Profile 5 / 8 is passed through, so the TV gets a native Dolby Vision signal. |
+| **HDR and Atmos** | HDR10, HDR10+ and HLG are output or converted to match your screen; Dolby Atmos and DTS:X can be bitstreamed over HDMI to your receiver, and the PC can also render them to 5.1 – 9.1.6 speaker layouts. |
+| **Cloud drive hub** | 115, Aliyun Drive, Quark, UC, Baidu, 123, Tianyi, China Mobile Cloud, Xunlei and more: scan a QR code or sign in, and the films go straight onto the poster wall with no need to download first. |
+| **NAS and media servers** | Add SMB, WebDAV or NFS by entering an IP address; AList / OpenList and STRM play directly; Emby, Jellyfin, Plex and fnOS TV connect directly, and several servers can form one library. |
+| **Poster wall and metadata** | Posters, plots and cast are downloaded automatically and local NFO files are read; 4K / HDR / Dolby Vision badges, version picking, and one-click rematching of misidentified films. |
+| **Live TV, remotes and languages** | Import M3U / TXT live sources with program guide and catch-up; scan a QR code and your phone is the remote; the interface comes in Simplified Chinese, Traditional Chinese and English. |
 
-### Library and discovery
+## Platforms
 
-- **Poster wall**: films, shows and music from local folders, external drives, NAS and cloud drives in one poster wall, with posters, plots and cast downloaded automatically; local NFO files and artwork are read too.
-- Categories, search, favorites, filters by year, tag, region and language, and a random “what to watch tonight” pick; big libraries load in batches with cached posters, so browsing stays smooth.
-- Mismatched films and missing posters show up in a “needs attention” list and a library check-up, where you can match them again.
-- When a film has several versions (4K, 1080p, Dolby Vision…), you choose, and your choice is remembered.
-- Resume, episode-after-episode playback (audio and subtitle choices remembered per season), and automatic intro and credits skipping, which you can mark by hand for a whole season.
-- “Wrap up”: stop playback, sync progress, then put the PC to sleep or shut it down on a timer. (PC)
+| Platform | Status | Install | Notes |
+| --- | --- | --- | --- |
+| Windows 10 / 11 x64 | Stable | [Installer / portable](#download) | The full version: Dolby Vision to the TV, RTX HDR, Atmos rendering, ASIO, Blu-ray disc menus |
+| macOS 14+ (Apple silicon) | Stable | [dmg, notarized by Apple](#download) | The same interface and library as on Windows |
+| macOS 14+ (Intel) | Stable | [dmg, notarized by Apple](#download) | No Atmos rendering or multichannel virtual sound card yet |
+| Android TV / TV boxes | Stable | [APK](#download) | Native 4K interface for the remote, Dolby Vision compositing and passthrough, frame rate matching |
+| Apple TV (tvOS) | TestFlight beta | [TestFlight](https://testflight.apple.com/join/upbqMNuP) | Built-in standalone engine, works without a PC |
+| iPhone / iPad | TestFlight beta | [TestFlight](https://testflight.apple.com/join/upbqMNuP) | Plays films on its own and works as a remote for the TV and PC |
+| Android phones / tablets | Stable | [APK](#download) | Plays films on its own and works as a remote |
+| Xbox | In Microsoft Store review | From the Store once listed | Big-screen interface for the controller |
+| Linux x86_64 | Test build | [AppImage](#download) | Not verified on a real desktop |
 
-### Cloud drives, NAS and media servers
-
-- **Cloud drives**: 115, Aliyun Drive, Quark, UC, Baidu, 123 and others; sign in or scan a QR code and they go straight into the poster wall without downloading first. New films sync on a schedule, and 115 can be watched live.
-- **NAS**: just enter an IP address; SMB, WebDAV and NFS are detected automatically.
-- **Media servers**: connect Emby, Jellyfin, Plex and fnOS TV directly, several at once in one library, with progress, watched status and favorites synced back.
-- **Finding and following**: find films by charts and filters, search shared cloud links and save them in one click; followed shows have new episodes saved to the cloud drive and library automatically, with Mikan for new anime. (PC)
-- Mount a cloud drive as a local disk, or share it to other devices at home over WebDAV. (PC)
-
-### Dolby Vision and HDR
-
-- **Dolby Vision**: Profiles 5, 7 and 8, with full dual-layer FEL composition. On Windows with an NVIDIA, AMD or Intel graphics card (AMD and Intel are experimental) connected to a Dolby Vision TV, Dolby Vision can be sent to the TV, which switches to Dolby mode.
-- Otherwise it is mapped to HDR10 or SDR to suit your screen, never a black screen; the optional CB1 mapping supports L2 / L8 trims and L5-based black-bar cropping.
-- HDR10, HDR10+ and HLG all play; SDR can be turned into HDR with RTX HDR (Windows · RTX cards) or CB1.
-- Refresh rate (23.976 / 24 / 50 / 59.94 / 60 Hz) and resolution follow the source, falling back to an integer multiple when the display can't do it, and remembering that.
-- **A/B picture comparison**: flip between two sets of settings in one click, or view them side by side. (PC)
-
-### Picture enhancement
-
-- AI upscaling (FSRCNNX, CB1 NScale, Anime4K and more), sharpening, denoising and debanding. (PC)
-- GPU video super resolution: NVIDIA RTX and Intel. (Windows)
-- Motion interpolation from 24 fps to 48 / 60 fps with RIFE, TensorRT RTX or AMD FRC, SVP compatible. (Windows · experimental)
-- One-click display tuning, per-genre picture calibration, ICC / 3D LUT color management and a 2.35:1 scope screen mode. (PC)
-- Optional madVR external renderer. (Windows · experimental)
-
-### Sound
-
-- **Speaker presets**: TV speakers, soundbar, home theater, headphones or AV receiver, set up in one click.
-- **HDMI bitstream passthrough**: your receiver decodes Dolby Atmos and DTS:X itself.
-- **Immersive rendering**: the PC renders Atmos, DTS:X and IAMF to your speaker layout, from 5.1 to 9.1.6, with placement calibration and VST3 plug-ins. (PC)
-- Stereo upmixing to surround, height channels added to 5.1 / 7.1, and virtual surround for headphones. (PC)
-- **BEQ bass restoration**: community-made bass EQ curves load automatically per film. (PC)
-- Audio sync: delays per source type and per TV, with quick per-film adjustments.
-
-### Playback, subtitles and danmaku
-
-- Blu-ray ISO / BDMV and DVD VIDEO_TS play directly, with disc menus (including BD-J), chapters and multi-version discs.
-- Side playlist, chapters, bookmarks, A-B loop and picture-in-picture; paste Bilibili, YouTube and other links to play them with the player's own picture and sound settings. (PC)
-- External subtitles load automatically and are picked by your Simplified, Traditional, bilingual or English preference, with two subtitles on screen at once; missing subtitles are matched online, and upcoming episodes are fetched ahead.
-- AI translation into bilingual subtitles (with your own translation service, local Ollama works too); subtitles in the black bars, custom fonts, and subtitles that aren't glaring in HDR.
-- Danmaku from Bilibili and other sources, with adjustable style, filter words and screen coverage.
-
-### Live TV and music
-
-- Import M3U / TXT lists or subscribe to live sources: channel wall, multi-line checks, EPG guides and catch-up; Emby / Jellyfin live channels can be imported too.
-- Browse music by album, with artwork and scrolling lyrics.
-
-### Remote and multiple devices
-
-- **Phone remote**: no app needed — scan the QR code on the PC to pick films, change channels and adjust picture and sound. (PC)
-- Physical remotes, mouse side buttons and keyboard keys are all customizable.
-- The phone and TV versions connect to the PC and share its library; progress and favorites sync across devices with anonymous cloud sync, WebDAV or Trakt.
-- The TV version is fully remote-driven, with automatic frame-rate switching, HDMI audio passthrough and immersive rendering.
-
-### Settings and privacy
-
-- All settings in one searchable window; a 3-step wizard on first launch sets up your screen, speakers and sources.
-- Interface in Simplified Chinese, Traditional Chinese and English.
-- One-click updates on the stable or early-access channel; settings can be backed up and restored.
-- Nothing is uploaded behind your back: update checks only read the version number, logs are uploaded only when you click, and anonymous diagnostics are off by default.
-
-The full feature list is in [Features](docs/功能介绍.en.md).
+The phone and TV apps work as standalone players, or connect to VisionMPV on your PC to share its poster wall library and act as remotes for each other.
 
 ## Screenshots
 
+### TV (screen recording on a real Apple TV 4K)
+
+<img src="screenshots/appletv-coverflow.webp" width="100%" alt="3D cover flow on Apple TV">
+
 | Home | Poster wall |
 | --- | --- |
-| ![Home](screenshots/应用首页.png) | ![Poster wall](screenshots/海报墙主页面1.png) |
+| <img src="screenshots/tv-home.jpg" alt="TV app home screen"> | <img src="screenshots/tv-poster-wall.jpg" alt="TV poster wall with genre, year and region filters"> |
+| **Details** | **Playback controls** |
+| <img src="screenshots/tv-detail.jpg" alt="TV details page showing the source format"> | <img src="screenshots/tv-player.jpg" alt="TV playback control bar"> |
 
-![Live TV](screenshots/电视直播页.png)
+### PC (Windows / macOS)
+
+| Poster wall home | Details |
+| --- | --- |
+| <img src="screenshots/pc-poster-home.jpg" alt="PC poster wall home"> | <img src="screenshots/pc-detail.jpg" alt="PC details page"> |
+| **Library** | **Playback and settings** |
+| <img src="screenshots/pc-poster-grid.jpg" alt="PC library"> | <img src="screenshots/pc-player-settings.jpg" alt="Settings opened during playback on the PC"> |
+| **Live TV** | **Blu-ray disc menu** |
+| <img src="screenshots/pc-live-tv.jpg" alt="Live TV channel wall"> | <img src="screenshots/pc-bluray-menu.jpg" alt="Blu-ray disc menu"> |
+
+### Phone remote (iPhone)
+
+<img src="screenshots/phone-remote.jpg" width="100%" alt="Phone remote: arrow keys, picking films from the poster wall, subtitles and sending to the TV">
+
+Screenshots show the Chinese interface; English and Traditional Chinese are a setting away.
+
+## Dolby Vision and HDR
+
+<table>
+<tr>
+<td width="50%"><img src="screenshots/tv-dolby-vision.jpg" alt="Apple TV settings: VisionMPV CB1 Dolby Cinema engine and Profile 7 dual-layer FEL"></td>
+<td width="50%"><img src="screenshots/pc-player-info.jpg" alt="Press I on the PC to see the source and the actual output"></td>
+</tr>
+</table>
+
+- **Dual-layer Dolby Vision (Profile 7 FEL / MEL) composited on the device**: the VisionMPV CB1 Dolby Cinema engine rebuilds the enhancement layer, keeps L2 / L8 dynamic metadata and crops black bars from L5. Works on Windows, macOS, Android TV and Apple TV.
+- **Single-layer Dolby Vision (Profile 5 / 8) passthrough**: the TV apps hand the native Dolby Vision signal to the TV; on Windows, an NVIDIA graphics card (AMD and Intel are experimental) connected to a Dolby Vision TV also outputs it directly and the TV switches to Dolby mode.
+- Otherwise it's converted to HDR10 or a standard picture to suit the screen, with no black screen; HDR10, HDR10+ and HLG all play, and standard films can be turned into HDR with RTX HDR (Windows · RTX cards) or CB1.
+- Refresh rate (23.976 / 24 / 50 / 59.94 / 60 Hz) and dynamic range follow the source automatically; press **I** during playback to see the actual output.
+
+Whether Dolby Vision to the TV, Atmos and disc menus work depends on your hardware, system and source. CB1 is a compatible implementation, not a Dolby-certified decoder.
+
+## Features
+
+Features marked “PC” are in both Windows and macOS; those marked “Windows” are Windows-only.
+
+<details open>
+<summary><b>Library and discovery</b></summary>
+
+- **Poster wall**: films, shows and music from local folders, external drives, NAS and cloud drives come together in one poster wall, with posters, plots and cast downloaded automatically; local NFO files and covers are read too.
+- Categories, search and favorites, filters by year, tag, region and language, and a random “What to Watch” pick; even a big library loads in batches with cached posters.
+- Misidentified films or missing posters show up in a “Needs attention” list and the Library Checkup, where you can match them again.
+- When a film comes in several versions (4K, 1080p, Dolby Vision and so on) you can choose one, and your choice is remembered.
+- Resume and binge-watching (audio and subtitle tracks remembered per season), with intros and credits detected and skipped automatically.
+- “Wrap Up”: stops playback and syncs progress, then can put the PC to sleep or shut it down on a timer. (PC)
+
+</details>
+
+<details open>
+<summary><b>Cloud drives, NAS and media servers</b></summary>
+
+- **Cloud drive hub**: 115, Aliyun Drive, Quark, UC, Baidu, 123, Tianyi, China Mobile Cloud, Xunlei and more — scan a QR code or sign in and the films go straight onto the poster wall; new films sync on a schedule, and 115 can be watched in real time.
+- **NAS**: just enter the IP address; SMB, WebDAV and NFS are detected automatically.
+- **AList / OpenList**: mounted folders and STRM files play the cloud drive address directly.
+- **Media servers**: Emby, Jellyfin, Plex and fnOS TV connect directly; several servers can be combined into one library, with progress, watched state and favorites synced back.
+- **Organizing and metadata**: cloud drive films are sorted and renamed automatically, touching only the index files on your PC, never the original files on the drive. (PC)
+- Mount a cloud drive as a local disk, or share it with other devices at home over WebDAV. (PC)
+
+</details>
+
+<details>
+<summary><b>Picture enhancement</b></summary>
+
+- AI upscaling (FSRCNNX, CB1 NScale, Anime4K and more), sharpening, denoising and debanding. (PC)
+- GPU video super resolution: NVIDIA RTX, Intel. (Windows)
+- Frame interpolation from 24 fps to 48 / 60 fps with RIFE, TensorRT RTX or AMD FRC, SVP compatible. (Windows · experimental)
+- One-click display tuning, picture calibration by type of film, ICC / 3D LUT color management and a 2.35:1 scope screen. (PC)
+- **A/B picture comparison** and **live picture tuning**: flip between two sets of settings or split the screen, and adjust brightness, color and HDR mapping while you watch. (PC)
+
+</details>
+
+<details>
+<summary><b>Sound</b></summary>
+
+- **Speaker presets**: TV speakers, soundbar, home theater, headphones or AV receiver, set up in one click.
+- **HDMI bitstream passthrough**: your receiver decodes Dolby Atmos and DTS:X itself.
+- **Atmos rendering**: Atmos, DTS:X and IAMF rendered to your speaker layout, with 5.1 to 9.1.6 placement calibration and VST3 plugins. (PC)
+- Upmix stereo to surround, add height channels to 5.1 / 7.1, and virtual surround for headphones. (PC)
+- **BEQ bass EQ**: per-film bass curves made by enthusiasts load automatically. (PC)
+- Audio sync: delays per source type and per TV, plus a temporary tweak for the current film.
+
+</details>
+
+<details>
+<summary><b>Playback, subtitles and danmaku</b></summary>
+
+- Blu-ray ISO / BDMV and DVD VIDEO_TS play directly, with disc menus (including BD-J), chapters and multi-version discs. Encrypted discs need your own key database.
+- Side playlist, chapters, bookmarks, A-B loop and picture-in-picture; paste a Bilibili or YouTube link to play it with the player's picture and sound settings. (PC)
+- External subtitles load automatically by your Simplified / Traditional / bilingual / English preference, with two subtitles on screen at once; when there are none, they're matched online.
+- AI translation of subtitles into bilingual ones (with your own translation service, a local Ollama works too); subtitles stay comfortable in HDR films.
+- Danmaku with adjustable style, filter words and screen coverage.
+
+</details>
+
+<details>
+<summary><b>Live TV, remotes and multiple devices</b></summary>
+
+- Import M3U / TXT or subscribe to live sources: channel wall, multi-source checks, EPG and catch-up; Emby / Jellyfin live channels can be imported too.
+- Music by album, with covers and scrolling lyrics.
+- **Phone remote**: scan the QR code on the PC to pick films, change channels and adjust picture and sound (PC); the phone app also controls the TV apps, and text typed on the phone is sent straight to the TV search.
+- Physical remotes, mouse side buttons and keyboard keys are all customizable.
+- Progress and favorites sync across devices through anonymous cloud sync, WebDAV or Trakt.
+
+</details>
+
+<details>
+<summary><b>Settings, updates and privacy</b></summary>
+
+- All settings in one window, with search; a 3-step wizard on first use sets things up from your screen, speakers and sources.
+- Interface in Simplified Chinese, Traditional Chinese and English.
+- One-click updates on the stable or early-access channel; settings can be backed up and restored.
+- Nothing is uploaded behind your back: the update check only reads the version number, logs are uploaded only when you click, and anonymous diagnostics are off by default.
+
+</details>
+
+See [Features](docs/功能介绍.en.md) for the full list and the [user guide](https://mpv.xiuzhentang.com/guide?lang=en) for how to use them.
 
 ## Download
 
@@ -103,13 +197,23 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 | Windows 10 / 11 x64 | `VisionMPV_v1.38.20.zip` | [v1.38.20](../../releases/latest) | Portable zip, unzip and run |
 | macOS (Apple silicon) | `VisionMPV_v1.38.20_macOS_arm64.dmg` | [v1.38.20](../../releases/latest) | Notarized by Apple |
 | macOS (Intel) | `VisionMPV_v1.38.20_macOS_x86_64.dmg` | [v1.38.20](../../releases/latest) | Notarized by Apple |
-| Android phones / tablets | `VisionMPV-Android-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | arm64-v8a + armeabi-v7a |
-| iOS (arm64) | `VisionMPV-iOS-arm64-v1.38.13-unsigned.ipa` | [mobile-v1.38.13](../../releases/tag/mobile-v1.38.13) | Unsigned; sign it yourself or use TrollStore / SideStore |
-| Android TV | `VisionMPV-AndroidTV-v1.38.14.apk` | [v1.38.14](../../releases/tag/v1.38.14) | Big-screen TV app with a native 4K interface |
-| Apple TV (tvOS) | `VisionMPV-tvOS-arm64-v1.38.14-b13-unsigned.ipa` | [v1.38.14](../../releases/tag/v1.38.14) | Unsigned; sign it yourself or use TrollStore / SideStore |
+| Android TV | `VisionMPV-AndroidTV-v1.38.21.apk` | [v1.38.21](../../releases/tag/v1.38.21) | Big-screen TV app with a native 4K interface |
+| Android phones / tablets | `VisionMPV-Android-v1.38.21.apk` | [v1.38.21](../../releases/tag/v1.38.21) | arm64-v8a + armeabi-v7a |
+| Apple TV / iPhone / iPad | TestFlight | [Join the beta](https://testflight.apple.com/join/upbqMNuP) | Recommended, updates automatically; see the steps below |
+| Apple TV (tvOS) | `VisionMPV-tvOS-arm64-v1.38.21-b23-unsigned.ipa` | [v1.38.21](../../releases/tag/v1.38.21) | Unsigned; sign it yourself or use TrollStore / SideStore |
+| iOS (arm64) | `VisionMPV-iOS-arm64-v1.38.21-unsigned.ipa` | [v1.38.21](../../releases/tag/v1.38.21) | Unsigned; sign it yourself or use TrollStore / SideStore |
+| Xbox | — | — | In Microsoft Store review |
 | Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | Test build, AppImage (glibc 2.39+, e.g. Ubuntu 24.04; needs WebKitGTK 4.1), not verified on a real desktop |
 
 Installed Windows and Mac versions tell you about updates and can upgrade in one click inside the app.
+
+### Apple TV and iPhone: install with TestFlight
+
+1. On your iPhone, install Apple's **TestFlight** app, then open the invitation link <https://testflight.apple.com/join/upbqMNuP> and tap “Accept”.
+2. On the iPhone, install VisionMPV right from TestFlight.
+3. On the Apple TV, make sure it's signed in with the same Apple ID, open the TestFlight app there, find VisionMPV and choose “Install”.
+
+TestFlight lets you know when a new version is available.
 
 ### Platform notes
 
@@ -121,9 +225,13 @@ Settings for the installer version and the portable version are kept separate. D
 
 Requires macOS 14 or later; there is one installer for Apple silicon (M-series) Macs and one for Intel Macs. The Intel version doesn't include Atmos rendering (Omniphony) or the multichannel virtual sound card yet. Open the dmg and drag VisionMPV.app into Applications, then open it. Dolby Vision to the TV, RTX HDR, ASIO and TrueHD / DTS-HD bitstream passthrough aren't supported yet. Most Ctrl shortcuts become ⌘ (for example ⌘O to open a file); single keys such as W, T, K and F work the same as on Windows.
 
-#### Android / iOS / Android TV
+#### Android TV / Apple TV
 
-They work as standalone players, or connect to VisionMPV on your PC to browse the PC's poster wall library directly.
+Operated entirely with the remote, with automatic frame rate and dynamic range matching and HDMI audio passthrough; use it as a standalone cinema or connect it to your PC to share the library.
+
+#### Android / iOS phones
+
+They work as standalone players, connect to VisionMPV on your PC to browse the PC's poster wall library directly, or act as a remote for the TV apps.
 
 ### Verifying files
 
@@ -137,8 +245,6 @@ Get-FileHash .\VisionMPV_Setup_v1.38.20.exe -Algorithm SHA256
 shasum -a 256 ~/Downloads/VisionMPV_v1.38.20_macOS_arm64.dmg
 ```
 
-Whether features such as Dolby Vision to the TV, Atmos and disc menus work depends on your hardware, system and source; press **I** during playback to see the actual output.
-
 ## Common keys (PC)
 
 | Key | Action | Key | Action |
@@ -149,14 +255,36 @@ Whether features such as Dolby Vision to the TV, Atmos and disc menus work depen
 | I | Info panel | K | Settings |
 | F | Full screen / window | Ctrl+K (⌘K on Mac) | Search settings |
 
-All keys can be changed in settings. See [Features](docs/功能介绍.en.md) for what each platform offers, and the [user guide](https://mpv.xiuzhentang.com/guide?lang=en) for how to use them.
+All keys can be changed in settings.
 
-## Beta group
+## Community
 
-Want to try new features first and talk to the developer directly? Join the beta QQ group. It gets frequent updates and new versions land there first; you can report problems or make suggestions right in the group.
+Want to try new features first and talk to the developer directly? Join the beta QQ group. New versions land there first, and you can report problems or make suggestions right in the group.
 
-**VisionMPV beta group: 1134179548** ([join](https://qm.qq.com/q/QIf2d5pU4Y))
+**VisionMPV beta group: 1134179548** ([join](https://qm.qq.com/q/QxBn8Zl2Eu))
 
-## Feedback
+You can also use the [feedback page](https://mpv.xiuzhentang.com/feedback.html) on the website; export logs in the app under “Feedback & Diagnostics” and send them along with the version, kind of source, graphics card and display device so the problem is easier to track down. Before sending, check the logs for any personal information you'd rather hide.
 
-The source code is planned to be uploaded later; for now this repository publishes the app's introduction and installers. If something goes wrong, use the [feedback page](https://mpv.xiuzhentang.com/feedback.html) on the website or just say so in the beta group; export logs in the app under “Feedback & Diagnostics” and send them along with the version, kind of source, graphics card and display device so the problem is easier to track down. Before sending, check the logs for any personal information you'd rather hide.
+## Star History
+
+<a href="https://star-history.com/#sunweike/VisionMPV&Date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=sunweike/VisionMPV&type=Date&theme=dark">
+    <img src="https://api.star-history.com/svg?repos=sunweike/VisionMPV&type=Date" alt="VisionMPV star history" width="100%">
+  </picture>
+</a>
+
+## Acknowledgments
+
+VisionMPV stands on the shoulders of these open-source projects:
+
+- [mpv](https://mpv.io): the player core; [FFmpeg](https://ffmpeg.org), [libplacebo](https://code.videolan.org/videolan/libplacebo), [libbluray](https://code.videolan.org/videolan/libbluray)
+- [CB1](https://github.com/CroqueMr/CB1) (CroqueMr): Dolby Vision reconstruction and the CB1 NScale upscaling shaders
+- [Kodi](https://kodi.tv)'s Dolby Vision test branch (dane-9): Dolby Vision tunnel packing and NVIDIA output
+- [Omniphony](https://github.com/mgth/Omniphony), [mpv-omniphony](https://github.com/mgth/mpv) and [harletty-bridge](https://github.com/harletty/harletty-bridge): Atmos rendering and the Dolby / DTS / IAMF decoding bridge
+- [uosc](https://github.com/tomasklaen/uosc), [thumbfast](https://github.com/po5/thumbfast): the playback interface and seek bar thumbnails
+- davs2, uavs3d: AVS2 / AVS3 decoding
+
+Each component's license and source ship with the installers under `licenses/`.
+
+This software is only a player and does not provide any film or TV content; posters and pictures in the screenshots only show the interface, and library content and live sources are set up by the user. Dolby, Dolby Vision and Dolby Atmos are trademarks of Dolby Laboratories; DTS:X is a trademark of DTS, Inc.; NVIDIA and RTX are trademarks of NVIDIA Corporation. This software is not affiliated with these companies or the mpv project.
