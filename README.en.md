@@ -195,8 +195,8 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.21.exe` | [v1.38.21](../../releases/latest) | Installer |
 | Windows 10 / 11 x64 | `VisionMPV_v1.38.21.zip` | [v1.38.21](../../releases/latest) | Portable zip, unzip and run |
-| macOS (Apple silicon) | `VisionMPV_v1.38.20_macOS_arm64.dmg` | [v1.38.20](../../releases/latest) | Notarized by Apple |
-| macOS (Intel) | `VisionMPV_v1.38.20_macOS_x86_64.dmg` | [v1.38.20](../../releases/latest) | Notarized by Apple |
+| macOS (Apple silicon) | `VisionMPV_v1.38.21_macOS_arm64.dmg` | [v1.38.21](../../releases/latest) | Notarized by Apple |
+| macOS (Intel) | `VisionMPV_v1.38.21_macOS_x86_64.dmg` | [v1.38.21](../../releases/latest) | Notarized by Apple |
 | Android TV | `VisionMPV-AndroidTV-v1.38.21.apk` | [v1.38.21](../../releases/tag/v1.38.21) | Big-screen TV app with a native 4K interface |
 | Android phones / tablets | `VisionMPV-Android-v1.38.21.apk` | [v1.38.21](../../releases/tag/v1.38.21) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [Join the beta](https://testflight.apple.com/join/upbqMNuP) | Recommended, updates automatically; see the steps below |
@@ -242,7 +242,7 @@ Get-FileHash .\VisionMPV_Setup_v1.38.21.exe -Algorithm SHA256
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.38.20_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.38.21_macOS_arm64.dmg
 ```
 
 ## Common keys (PC)
