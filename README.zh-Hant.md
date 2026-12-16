@@ -270,6 +270,8 @@ shasum -a 256 ~/Downloads/VisionMPV_v1.38.24_macOS_arm64.dmg
 - [uosc](https://github.com/tomasklaen/uosc)、[thumbfast](https://github.com/po5/thumbfast)：播放介面與進度條縮圖
 - davs2、uavs3d：AVS2 / AVS3 解碼
 
+部分程式碼採用 [mpv-Yaozhi](https://github.com/Yaozhil/mpv-Yaozhi/tree/main)（Yaozhil），歡迎大家前往體驗。
+
 各元件的許可證與來源隨安裝檔放在 `licenses/`。
 
 本軟體只是播放工具，不提供任何影視內容；截圖中的海報和畫面僅作介面展示，片庫內容與直播源由使用者自行設定。Dolby、Dolby Vision、Dolby Atmos 是 Dolby Laboratories 的商標；DTS:X 是 DTS, Inc. 的商標；NVIDIA、RTX 是 NVIDIA Corporation 的商標。本軟體與上述公司及 mpv 官方無關。

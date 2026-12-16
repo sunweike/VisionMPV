@@ -285,6 +285,8 @@ VisionMPV stands on the shoulders of these open-source projects:
 - [uosc](https://github.com/tomasklaen/uosc), [thumbfast](https://github.com/po5/thumbfast): the playback interface and seek bar thumbnails
 - davs2, uavs3d: AVS2 / AVS3 decoding
 
+Some of the code comes from [mpv-Yaozhi](https://github.com/Yaozhil/mpv-Yaozhi/tree/main) (Yaozhil) — feel free to give it a try.
+
 Each component's license and source ship with the installers under `licenses/`.
 
 This software is only a player and does not provide any film or TV content; posters and pictures in the screenshots only show the interface, and library content and live sources are set up by the user. Dolby, Dolby Vision and Dolby Atmos are trademarks of Dolby Laboratories; DTS:X is a trademark of DTS, Inc.; NVIDIA and RTX are trademarks of NVIDIA Corporation. This software is not affiliated with these companies or the mpv project.
