@@ -25,7 +25,7 @@
 
 </div>
 
-視界 MPV 是基於 mpv 的家庭劇院播放器，**免費使用**。電腦、電視、手機都能裝：**Windows、macOS（Apple 晶片 / Intel）、Android TV、Apple TV、iPhone / iPad、Android 手機 / 平板**，Xbox 版正在微軟商店上架審核。家裡的片子自動整理成海報牆，再用最好的畫面和聲音放出來；遙控器、鍵盤滑鼠、手機都能操作，各平台跟著同一個版本號持續更新。
+視界 MPV 是基於 mpv 的家庭劇院播放器，**免費使用**。電腦、電視、手機都能裝：**Windows、macOS（Apple 晶片 / Intel）、Android TV、Apple TV、iPhone / iPad、Android 手機 / 平板**，Xbox 版即將在微軟商店上線。家裡的片子自動整理成海報牆，再用最好的畫面和聲音放出來；遙控器、鍵盤滑鼠、手機都能操作，各平台跟著同一個版本號持續更新。
 
 > 目前發布版本：**v1.38.24**（Windows、macOS；手機和電視版見 [下載](#下載)）。本儲存庫只發布應用介紹和安裝檔，原始碼計畫後續整理上傳。暫未附開源許可證，軟體及素材的使用權限以作者後續說明為準。
 
@@ -51,7 +51,7 @@
 | Apple TV（tvOS） | TestFlight 公測 | [TestFlight](https://testflight.apple.com/join/upbqMNuP) | 內建本機獨立引擎，不開電腦也能用 |
 | iPhone / iPad | TestFlight 公測 | [TestFlight](https://testflight.apple.com/join/upbqMNuP) | 獨立看片，也能當電視和電腦的遙控器 |
 | Android 手機 / 平板 | 正式版 | [APK](#下載) | 獨立看片，也能當遙控器 |
-| Xbox | 微軟商店上架審核中 | 上架後在商店安裝 | 手把操作的大螢幕介面 |
+| Xbox | 即將上線 | 上線後在微軟商店安裝 | 手把操作的大螢幕介面 |
 | Linux x86_64 | 測試版 | [AppImage](#下載) | 未在真實桌面驗證 |
 
 手機、電視版可以單獨當播放器用，也可以連上電腦上的視界 MPV，共用電腦的海報牆片庫、互相遙控。
@@ -198,7 +198,7 @@
 | Apple TV / iPhone / iPad | TestFlight | [加入測試](https://testflight.apple.com/join/upbqMNuP) | 推薦，自動更新；安裝方法見下 |
 | Apple TV（tvOS） | `VisionMPV-tvOS-arm64-v1.38.21-b23-unsigned.ipa` | [v1.38.21](../../releases/tag/v1.38.21) | 未簽名，需自簽 / TrollStore / SideStore |
 | iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.21-unsigned.ipa` | [v1.38.21](../../releases/tag/v1.38.21) | 未簽名，需自簽 / TrollStore / SideStore |
-| Xbox | — | — | 微軟商店上架審核中 |
+| Xbox | — | — | 即將在微軟商店上線 |
 | Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | 測試版 AppImage（glibc 2.39+，如 Ubuntu 24.04；需 WebKitGTK 4.1），未在真實桌面驗證 |
 
 已安裝的 Windows 和 Mac 版會提示更新，可以在應用裡一鍵升級。

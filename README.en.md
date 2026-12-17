@@ -25,7 +25,7 @@ Dolby Vision · HDR · Dolby Atmos · Poster wall · Cloud drives / NAS / media 
 
 </div>
 
-VisionMPV is a home-theater player built on mpv, and it is **free to use**. It runs on computers, TVs and phones: **Windows, macOS (Apple silicon / Intel), Android TV, Apple TV, iPhone / iPad and Android phones / tablets**, and an Xbox version is in Microsoft Store review. It turns the films at home into a poster wall and plays them with the best picture and sound your setup allows; drive it with a remote, keyboard and mouse, or your phone. Every platform shares one version number and keeps getting updates.
+VisionMPV is a home-theater player built on mpv, and it is **free to use**. It runs on computers, TVs and phones: **Windows, macOS (Apple silicon / Intel), Android TV, Apple TV, iPhone / iPad and Android phones / tablets**, and an Xbox version is coming soon to the Microsoft Store. It turns the films at home into a poster wall and plays them with the best picture and sound your setup allows; drive it with a remote, keyboard and mouse, or your phone. Every platform shares one version number and keeps getting updates.
 
 > Current release: **v1.38.24** (Windows, macOS; see [Download](#download) for the phone and TV apps). This repository only publishes the app's introduction and installers; the source code is planned to be tidied up and uploaded later. No open-source license is attached yet; how the software and its assets may be used is subject to the author's later statement.
 >
@@ -53,7 +53,7 @@ VisionMPV is a home-theater player built on mpv, and it is **free to use**. It r
 | Apple TV (tvOS) | TestFlight beta | [TestFlight](https://testflight.apple.com/join/upbqMNuP) | Built-in standalone engine, works without a PC |
 | iPhone / iPad | TestFlight beta | [TestFlight](https://testflight.apple.com/join/upbqMNuP) | Plays films on its own and works as a remote for the TV and PC |
 | Android phones / tablets | Stable | [APK](#download) | Plays films on its own and works as a remote |
-| Xbox | In Microsoft Store review | From the Store once listed | Big-screen interface for the controller |
+| Xbox | Coming soon | From the Microsoft Store once available | Big-screen interface for the controller |
 | Linux x86_64 | Test build | [AppImage](#download) | Not verified on a real desktop |
 
 The phone and TV apps work as standalone players, or connect to VisionMPV on your PC to share its poster wall library and act as remotes for each other.
@@ -202,7 +202,7 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 | Apple TV / iPhone / iPad | TestFlight | [Join the beta](https://testflight.apple.com/join/upbqMNuP) | Recommended, updates automatically; see the steps below |
 | Apple TV (tvOS) | `VisionMPV-tvOS-arm64-v1.38.21-b23-unsigned.ipa` | [v1.38.21](../../releases/tag/v1.38.21) | Unsigned; sign it yourself or use TrollStore / SideStore |
 | iOS (arm64) | `VisionMPV-iOS-arm64-v1.38.21-unsigned.ipa` | [v1.38.21](../../releases/tag/v1.38.21) | Unsigned; sign it yourself or use TrollStore / SideStore |
-| Xbox | — | — | In Microsoft Store review |
+| Xbox | — | — | Coming soon to the Microsoft Store |
 | Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | Test build, AppImage (glibc 2.39+, e.g. Ubuntu 24.04; needs WebKitGTK 4.1), not verified on a real desktop |
 
 Installed Windows and Mac versions tell you about updates and can upgrade in one click inside the app.
