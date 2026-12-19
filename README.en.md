@@ -263,6 +263,10 @@ Want to try new features first and talk to the developer directly? Join the beta
 
 **VisionMPV beta group: 1134179548** ([join](https://qm.qq.com/q/QxBn8Zl2Eu))
 
+You can also scan this code with WeChat to join the beta WeChat group (it works until 26 December; after that, join the QQ group first):
+
+<img src="screenshots/wechat-group.png" width="220" alt="QR code of the VisionMPV beta WeChat group">
+
 You can also use the [feedback page](https://mpv.xiuzhentang.com/feedback.html) on the website; export logs in the app under “Feedback & Diagnostics” and send them along with the version, kind of source, graphics card and display device so the problem is easier to track down. Before sending, check the logs for any personal information you'd rather hide.
 
 ## Star History

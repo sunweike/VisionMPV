@@ -248,6 +248,10 @@ shasum -a 256 ~/Downloads/VisionMPV_v1.38.27_macOS_arm64.dmg
 
 **视界 MPV 内测群：1134179548**（[点击入群](https://qm.qq.com/q/QxBn8Zl2Eu)）
 
+也可以用微信扫码加入内测微信群（二维码 12 月 26 日前有效，过期请先加 QQ 群）：
+
+<img src="screenshots/wechat-group.png" width="220" alt="视界 MPV 内测微信群二维码">
+
 遇到问题也可以到 [官网反馈页](https://mpv.xiuzhentang.com/feedback.html) 提交；在应用里用「反馈与诊断」导出日志，附上版本、片源类型、显卡和显示设备一起反馈，更容易查清楚。发出前请先看看日志里有没有要隐藏的个人信息。
 
 ## Star History
