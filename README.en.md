@@ -172,7 +172,7 @@ Features marked “PC” are in both Windows and macOS; those marked “Windows�
 - Music by album, with covers and scrolling lyrics.
 - **Phone remote**: scan the QR code on the PC to pick films, change channels and adjust picture and sound (PC); the phone app also controls the TV apps, and text typed on the phone is sent straight to the TV search.
 - Physical remotes, mouse side buttons and keyboard keys are all customizable.
-- **Voice and assistant API** (experimental): let Siri / Shortcuts, Home Assistant, scripts or your own AI agent find, play and control films on the computer; see the [API guide](docs/语音与助手接口.en.md). (PC)
+- **Voice and assistant API** (experimental): import ready-made Siri shortcuts on iPhone, or let Home Assistant, scripts or your own AI agent find, play and control films on the computer; see the [API guide](docs/语音与助手接口.en.md). (PC)
 - Progress and favorites sync across devices through anonymous cloud sync, WebDAV or Trakt.
 
 </details>
