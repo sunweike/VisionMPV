@@ -193,8 +193,8 @@
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.38.29.exe` | [v1.38.29](../../releases/latest) | 安裝程式 |
 | Windows 10 / 11 x64 | `VisionMPV_v1.38.29.zip` | [v1.38.29](../../releases/latest) | 可攜壓縮檔，解壓即用 |
-| macOS（Apple 晶片） | `VisionMPV_v1.38.28_macOS_arm64.dmg` | [v1.38.28](../../releases/latest) | 已通過 Apple 公證 |
-| macOS（Intel 晶片） | `VisionMPV_v1.38.28_macOS_x86_64.dmg` | [v1.38.28](../../releases/latest) | 已通過 Apple 公證 |
+| macOS（Apple 晶片） | `VisionMPV_v1.38.29_macOS_arm64.dmg` | [v1.38.29](../../releases/latest) | 已通過 Apple 公證 |
+| macOS（Intel 晶片） | `VisionMPV_v1.38.29_macOS_x86_64.dmg` | [v1.38.29](../../releases/latest) | 已通過 Apple 公證 |
 | Android TV | `VisionMPV-AndroidTV-v1.38.21.apk` | [v1.38.21](../../releases/tag/v1.38.21) | 電視大螢幕版，原生 4K 介面 |
 | Android 手機 / 平板 | `VisionMPV-Android-v1.38.21.apk` | [v1.38.21](../../releases/tag/v1.38.21) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [加入測試](https://testflight.apple.com/join/upbqMNuP) | 推薦，自動更新；安裝方法見下 |
@@ -229,7 +229,7 @@ Get-FileHash .\VisionMPV_Setup_v1.38.29.exe -Algorithm SHA256
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.38.28_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.38.29_macOS_arm64.dmg
 ```
 
 ## 常用按鍵（電腦版）
