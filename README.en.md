@@ -38,7 +38,7 @@ VisionMPV is a home-theater player built on mpv, and it is **free to use**. It r
 | **Dolby Vision** | Dual-layer Profile 7 FEL is composited on the device by the VisionMPV CB1 Dolby Cinema engine, keeping L2 / L8 dynamic metadata and cropping black bars from L5; single-layer Profile 5 / 8 is passed through, so the TV gets a native Dolby Vision signal. |
 | **HDR and Atmos** | HDR10, HDR10+ and HLG are output or converted to match your screen; Dolby Atmos and DTS:X can be bitstreamed over HDMI to your receiver, and the PC can also render them to 5.1 – 9.1.6 speaker layouts. |
 | **Cloud drive hub** | 115, Aliyun Drive, Quark, UC, Baidu, 123, Tianyi, China Mobile Cloud, Xunlei and more: scan a QR code or sign in, and the films go straight onto the poster wall with no need to download first. |
-| **NAS and media servers** | Add SMB, WebDAV or NFS by entering an IP address; AList / OpenList and STRM play directly; Emby, Jellyfin, Plex and fnOS TV connect directly, and several servers can form one library. |
+| **NAS and media servers** | Add SMB, WebDAV or NFS by entering an IP address; AList / OpenList and STRM play directly; Emby, Jellyfin, Plex, fnOS TV and UGREEN Video connect directly, and several servers can form one library. |
 | **Poster wall and metadata** | Posters, plots and cast are downloaded automatically and local NFO files are read; 4K / HDR / Dolby Vision badges, version picking, and one-click rematching of misidentified films. |
 | **Live TV, remotes and languages** | Import M3U / TXT live sources with program guide and catch-up; scan a QR code and your phone is the remote; the interface comes in Simplified Chinese, Traditional Chinese and English. |
 
@@ -124,7 +124,7 @@ Features marked “PC” are in both Windows and macOS; those marked “Windows�
 - **Cloud drive hub**: 115, Aliyun Drive, Quark, UC, Baidu, 123, Tianyi, China Mobile Cloud, Xunlei and more — scan a QR code or sign in and the films go straight onto the poster wall; new films sync on a schedule, and 115 can be watched in real time.
 - **NAS**: just enter the IP address; SMB, WebDAV and NFS are detected automatically.
 - **AList / OpenList**: mounted folders and STRM files play the cloud drive address directly.
-- **Media servers**: Emby, Jellyfin, Plex and fnOS TV connect directly; several servers can be combined into one library, with progress, watched state and favorites synced back.
+- **Media servers**: Emby, Jellyfin, Plex, fnOS TV and UGREEN Video connect directly; several servers can be combined into one library, with progress, watched state and favorites synced back.
 - **Organizing and metadata**: cloud drive films are sorted and renamed automatically, touching only the index files on your PC, never the original files on the drive. (PC)
 - Mount a cloud drive as a local disk, or share it with other devices at home over WebDAV. (PC)
 
@@ -146,7 +146,7 @@ Features marked “PC” are in both Windows and macOS; those marked “Windows�
 
 - **Speaker presets**: TV speakers, soundbar, home theater, headphones or AV receiver, set up in one click.
 - **HDMI bitstream passthrough**: your receiver decodes Dolby Atmos and DTS:X itself.
-- **Atmos rendering**: Atmos, DTS:X and IAMF rendered to your speaker layout, with 5.1 to 9.1.6 placement calibration and VST3 plugins. (PC)
+- **Atmos rendering**: Atmos, DTS:X and IAMF rendered to your speaker layout, with 5.1 to 9.1.6 placement calibration, room correction for each speaker and VST3 plugins. (PC)
 - Upmix stereo to surround, add height channels to 5.1 / 7.1, and virtual surround for headphones. (PC)
 - **BEQ bass EQ**: per-film bass curves made by enthusiasts load automatically. (PC)
 - Audio sync: delays per source type and per TV, plus a temporary tweak for the current film.
@@ -160,6 +160,7 @@ Features marked “PC” are in both Windows and macOS; those marked “Windows�
 - Side playlist, chapters, bookmarks, A-B loop and picture-in-picture; paste a Bilibili or YouTube link to play it with the player's picture and sound settings. (PC)
 - External subtitles load automatically by your Simplified / Traditional / bilingual / English preference, with two subtitles on screen at once; when there are none, they're matched online.
 - AI translation of subtitles into bilingual ones (with your own translation service, a local Ollama works too); subtitles stay comfortable in HDR films.
+- **AI effect subtitles** (experimental): text on signs, letters and screens in the picture is recognized and turned into translated effect subtitles that follow the picture, generated while you watch if you like. (PC)
 - Danmaku with adjustable style, filter words and screen coverage.
 
 </details>
