@@ -1,13 +1,13 @@
 ---
 name: visionmpv-ai-watch
-description: Control the VisionMPV (视界 MPV) home-cinema player through its vision-ai/1 HTTP API or visionmpv:// links. Use when the user asks to play a film or episode on their VisionMPV computer, pick from a result list ("play the second one" / 播放第二个), switch versions, continue watching, or pause, seek, change volume or mute ("暂停", "快进一分钟", "音量调到 30%").
+description: Control the VisionMPV (视界 MPV) home-cinema player through its vision-ai/1 HTTP API or visionmpv:// links. Use when the user asks to play a film or episode on their VisionMPV computer, pick from a result list ("play the second one" / 播放第二个), go to the next episode, switch versions, subtitles or audio tracks, continue watching, or pause, seek, change volume or mute ("暂停", "下一集", "快进一分钟", "音量调到 30%", "打开中文字幕").
 ---
 
 # VisionMPV: find, play and control (vision-ai/1)
 
 Full contract, in three languages: [docs/语音与助手接口.en.md](https://github.com/sunweike/VisionMPV/blob/main/docs/语音与助手接口.en.md) (English), [docs/语音与助手接口.md](https://github.com/sunweike/VisionMPV/blob/main/docs/语音与助手接口.md) (简体中文).
 
-The API takes structured fields only. **You** turn the user's sentence into fields; the API never interprets free text.
+Prefer the structured endpoints: **you** turn the user's sentence into fields, which works in any language. `POST /say {"text": …}` also accepts one Chinese sentence as said (rule-based, no language model); use it only to pass a Chinese sentence through unchanged, and check `understood` / `error.code == "not_understood"` in the answer.
 
 ## 0. Setup the user does once (you can't do it for them)
 
@@ -34,11 +34,14 @@ The API takes structured fields only. **You** turn the user's sentence into fiel
 | Play the second one / 播放第二个 | `POST /select {"sessionId":…,"snapshotVersion":<from that list>,"index":2}` |
 | Just play the best one / 直接播放最合适的 | `POST /select {"sessionId":…,"action":"best"}` |
 | A smoother version / 换一个更流畅的 | `POST /select {"sessionId":…,"action":"next_source","prefer":"smooth"}` |
+| Next / previous episode / 下一集 | `POST /select {"sessionId":…,"action":"next_episode"}` / `"prev_episode"` |
 | Cancel / 取消 | `POST /select {"sessionId":…,"action":"cancel"}` |
 | Pause / resume / stop | `POST /control {"action":"pause"}` / `"resume"` / `"stop"` |
 | Forward a minute / back 30 s | `POST /control {"action":"seek","mode":"relative","value":60}` / `-30` |
 | Quieter / volume 30% | `POST /control {"action":"volume","mode":"relative","value":-10}` / `{"mode":"absolute","value":30}` |
 | Mute / unmute | `POST /control {"action":"mute","on":true}` / `false` |
+| Chinese subtitles / subtitles off | `POST /control {"action":"subtitle","mode":"language","language":"zh"}` / `{"action":"subtitle","mode":"off"}` (only when `features.tracks`) |
+| Cantonese / original audio | `POST /control {"action":"audio","mode":"language","language":"yue"}` / `"original"`; `"mode":"next"` cycles |
 | What's playing? | `GET /state?targetDeviceId=…` |
 | Search my cloud drives too | Only after the user **explicitly agrees**: `watch` with `"allowExternal":true` |
 
@@ -53,6 +56,7 @@ All `watch` / `select` / `control` bodies also carry `requestId` and `targetDevi
 - `no_match` with `externalAvailable: true`: ask whether to search the cloud drives; don't do it unasked.
 - `verified: false` on a control: say the command was sent but not confirmed yet.
 - `unsupported` on volume/mute: the computer uses passthrough; tell the user to use the receiver or TV remote.
+- `track_not_found`: the file has no subtitle or audio track in that language; say so, don't pick another language unasked.
 - `disabled`: the switch is off. `forbidden` / HTTP 401: wrong or watch-only token, or IP not allowed. `session_expired` / `session_not_found` / `target_mismatch`: ask the user to say it again.
 - Never move playback to another device on your own, and never claim a device that is off or asleep can be woken.
 
