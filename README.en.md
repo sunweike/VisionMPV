@@ -19,7 +19,7 @@ Dolby Vision · HDR · Dolby Atmos · Poster wall · Cloud drives / NAS / media 
 
 [简体中文](README.md) · [繁體中文](README.zh-Hant.md) · **English**
 
-[Website](https://mpv.xiuzhentang.com/?lang=en) · [Download](#download) · [User guide](https://mpv.xiuzhentang.com/guide?lang=en) · [Features](docs/功能介绍.en.md) · [Community](#community)
+[Website](https://mpv.xiuzhentang.com/?lang=en) · [Download](#download) · [User guide](https://mpv.xiuzhentang.com/guide?lang=en) · [Features](docs/功能介绍.en.md) · [Voice & assistant API](docs/语音与助手接口.en.md) · [Community](#community)
 
 <img src="screenshots/hero.jpg" width="100%" alt="VisionMPV on a PC, an Apple TV and a phone">
 
@@ -172,6 +172,7 @@ Features marked “PC” are in both Windows and macOS; those marked “Windows�
 - Music by album, with covers and scrolling lyrics.
 - **Phone remote**: scan the QR code on the PC to pick films, change channels and adjust picture and sound (PC); the phone app also controls the TV apps, and text typed on the phone is sent straight to the TV search.
 - Physical remotes, mouse side buttons and keyboard keys are all customizable.
+- **Voice and assistant API** (experimental): let Siri / Shortcuts, Home Assistant, scripts or your own AI agent find, play and control films on the computer; see the [API guide](docs/语音与助手接口.en.md). (PC)
 - Progress and favorites sync across devices through anonymous cloud sync, WebDAV or Trakt.
 
 </details>

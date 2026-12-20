@@ -19,7 +19,7 @@
 
 **简体中文** · [繁體中文](README.zh-Hant.md) · [English](README.en.md)
 
-[官网](https://mpv.xiuzhentang.com) · [下载](#下载) · [使用指南](https://mpv.xiuzhentang.com/guide) · [功能介绍](docs/功能介绍.md) · [交流群](#交流群)
+[官网](https://mpv.xiuzhentang.com) · [下载](#下载) · [使用指南](https://mpv.xiuzhentang.com/guide) · [功能介绍](docs/功能介绍.md) · [语音与助手接口](docs/语音与助手接口.md) · [交流群](#交流群)
 
 <img src="screenshots/hero.jpg" width="100%" alt="视界 MPV 在电脑、Apple TV 和手机上的界面">
 
@@ -168,6 +168,7 @@
 - 音乐按专辑浏览，显示封面和滚动歌词。
 - **手机遥控**：手机扫电脑上的二维码就能选片、换台、调画面和声音（电脑）；手机 App 也能遥控电视版，打字搜索直接推到电视。
 - 实体遥控器、鼠标侧键、键盘按键都能自定义。
+- **语音与助手接口**（实验）：用 Siri / 快捷指令、Home Assistant、脚本或自己的 AI 助手让电脑找片、播放和遥控，见 [接口说明](docs/语音与助手接口.md)。（电脑）
 - 进度和收藏可以用匿名云同步、WebDAV、Trakt 在多台设备间同步。
 
 </details>

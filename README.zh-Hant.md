@@ -19,7 +19,7 @@
 
 [简体中文](README.md) · **繁體中文** · [English](README.en.md)
 
-[官網](https://mpv.xiuzhentang.com) · [下載](#下載) · [使用指南](https://mpv.xiuzhentang.com/guide) · [功能介紹](docs/功能介绍.zh-Hant.md) · [交流群](#交流群)
+[官網](https://mpv.xiuzhentang.com) · [下載](#下載) · [使用指南](https://mpv.xiuzhentang.com/guide) · [功能介紹](docs/功能介绍.zh-Hant.md) · [語音與助手介面](docs/语音与助手接口.zh-Hant.md) · [交流群](#交流群)
 
 <img src="screenshots/hero.jpg" width="100%" alt="視界 MPV 在電腦、Apple TV 和手機上的介面">
 
@@ -168,6 +168,7 @@
 - 音樂按專輯瀏覽，顯示封面和滾動歌詞。
 - **手機遙控**：手機掃電腦上的 QR Code 就能選片、換台、調畫面和聲音（電腦）；手機 App 也能遙控電視版，打字搜尋直接推到電視。
 - 實體遙控器、滑鼠側鍵、鍵盤按鍵都能自訂。
+- **語音與助手介面**（實驗）：用 Siri / 捷徑、Home Assistant、腳本或自己的 AI 助手讓電腦找片、播放和遙控，見 [介面說明](docs/语音与助手接口.zh-Hant.md)。（電腦）
 - 進度和收藏可以用匿名雲同步、WebDAV、Trakt 在多台裝置間同步。
 
 </details>
