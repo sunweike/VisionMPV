@@ -5,7 +5,7 @@ description: Control the VisionMPV (视界 MPV) home-cinema player through its v
 
 # VisionMPV: find, play and control (vision-ai/1)
 
-Full contract, in three languages: [docs/语音与助手接口.en.md](../../docs/语音与助手接口.en.md) (English), [docs/语音与助手接口.md](../../docs/语音与助手接口.md) (简体中文).
+Full contract, in three languages: [docs/语音与助手接口.en.md](https://github.com/sunweike/VisionMPV/blob/main/docs/语音与助手接口.en.md) (English), [docs/语音与助手接口.md](https://github.com/sunweike/VisionMPV/blob/main/docs/语音与助手接口.md) (简体中文).
 
 The API takes structured fields only. **You** turn the user's sentence into fields; the API never interprets free text.
 
