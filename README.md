@@ -16,6 +16,7 @@
 [![平台](https://img.shields.io/badge/%E5%B9%B3%E5%8F%B0-Windows%20%7C%20macOS%20%7C%20Android%20%7C%20iOS%20%7C%20Apple%20TV%20%7C%20Android%20TV-6f42c1)](#全平台)
 [![TestFlight](https://img.shields.io/badge/TestFlight-iPhone%20%2F%20Apple%20TV-0d96f6?logo=apple&logoColor=white)](https://testflight.apple.com/join/upbqMNuP)
 [![QQ 群](https://img.shields.io/badge/QQ%20%E7%BE%A4-1134179548-12b7f5?logo=tencentqq&logoColor=white)](https://qm.qq.com/q/QxBn8Zl2Eu)
+[![Telegram](https://img.shields.io/badge/Telegram-VisionMPV-26a5e4?logo=telegram&logoColor=white)](https://t.me/VisionMPV)
 
 **简体中文** · [繁體中文](README.zh-Hant.md) · [English](README.en.md)
 
@@ -27,7 +28,7 @@
 
 视界 MPV 是基于 mpv 的家庭影院播放器，**免费使用**。电脑、电视、手机都能装：**Windows、macOS（Apple 芯片 / Intel）、Android TV、Apple TV、iPhone / iPad、Android 手机 / 平板**，Xbox 版已在微软商店上线。家里的片子自动整理成海报墙，再用最好的画面和声音放出来；遥控器、键鼠、手机都能操作，各平台跟着同一个版本号持续更新。
 
-> 当前发布版本：**v1.39.1**（Windows、macOS；手机和电视版见 [下载](#下载)）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
+> 当前发布版本：**v1.39.1**（Windows、macOS v1.38.29；手机和电视版见 [下载](#下载)）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
 
 ## 亮点
 
@@ -38,6 +39,8 @@
 | **网盘中心** | 115、阿里云盘、夸克、UC、百度、123、天翼、移动云盘、迅雷等，扫码或登录后直接加进海报墙，不用先下载。 |
 | **NAS 与媒体服务器** | SMB、WebDAV、NFS 填 IP 就能加；AList / OpenList、STRM 直接播；Emby、Jellyfin、Plex、飞牛影视、绿联云影视直连，可多台合成一个片库。 |
 | **海报墙与刮削** | 自动下载海报、简介、演员，读取本地 NFO；4K / HDR / 杜比视界角标、多版本选择、认错片一键重新匹配。 |
+| **音乐库** | 听歌有自己的一页：封面墙、唱片架、曲目单、唱机四种样子，电脑文件夹、网盘、NAS 和 Emby / Jellyfin / Plex 里的歌都能放进来，边放边翻专辑。（电脑） |
+| **画面工坊** | 觉得画面太暗、太亮、颜色不对，边放边调，存成自己的，下次自动套用。（电脑） |
 | **直播、遥控与多语言** | 导入 M3U / TXT 直播源，节目单与回看；手机扫码就是遥控器；界面有简体中文、繁體中文、English。 |
 
 ## 全平台
@@ -77,22 +80,27 @@
 | <img src="screenshots/pc-poster-grid.jpg" alt="电脑版片库"> | <img src="screenshots/pc-player-settings.jpg" alt="电脑版播放中打开设置"> |
 | **电视直播** | **蓝光原盘菜单** |
 | <img src="screenshots/pc-live-tv.jpg" alt="电视直播频道墙"> | <img src="screenshots/pc-bluray-menu.jpg" alt="蓝光原盘菜单"> |
+| **音乐库** | **正在播放** |
+| <img src="screenshots/pc-music.jpg" alt="音乐库的封面墙"> | <img src="screenshots/pc-music-now.jpg" alt="正在播放：大封面和歌词"> |
+| **画面工坊** | **特效字幕工坊**（示例画面，译文位置手动微调过） |
+| <img src="screenshots/pc-studio.jpg" alt="画面工坊：亮度曲线、滑块和正在放的画面并排"> | <img src="screenshots/pc-assfx.jpg" alt="特效字幕：画面里的外文翻译成中文"> |
 
-### 手机遥控（iPhone）
+### 手机遥控
 
-<img src="screenshots/phone-remote.jpg" width="100%" alt="手机遥控：方向键、海报墙选片、字幕与推送">
+<img src="screenshots/phone-remote.jpg" width="100%" alt="手机遥控：方向键、选片、调画面和声音">
 
 ## 杜比视界与 HDR
 
 <table>
 <tr>
 <td width="50%"><img src="screenshots/tv-dolby-vision.jpg" alt="Apple TV 设置中心：视界 CB1 杜比影院引擎、Profile 7 双层 FEL"></td>
-<td width="50%"><img src="screenshots/pc-player-info.jpg" alt="电脑版按 I 查看片源与实际输出"></td>
+<td width="50%"><img src="screenshots/pc-dv-settings.jpg" alt="电脑版播放时按 K，杜比视界的每一项都能单独改"></td>
 </tr>
 </table>
 
 - **双层杜比视界（Profile 7 FEL / MEL）本机软合成**：视界 CB1 杜比影院引擎重建增强层，保留 L2 / L8 动态元数据，按 L5 信息去黑边。Windows、macOS、Android TV、Apple TV 都能用。
 - **单层杜比视界（Profile 5 / 8）直通**：电视版把原生杜比视界信号交给电视；Windows 上用 NVIDIA 显卡（AMD、Intel 为实验功能）连杜比视界电视也能直出，电视进入杜比模式。
+- Apple 芯片的 Mac 接杜比视界电视时，也能让电视进入杜比视界（实验功能，要看电视和连接方式）。
 - 其他情况按屏幕能力换算成 HDR10 或普通画面，不黑屏；HDR10、HDR10+、HLG 都能播，普通片可用 RTX HDR（Windows · RTX 显卡）或 CB1 转成 HDR。
 - 按片源自动切换刷新率（23.976 / 24 / 50 / 59.94 / 60 Hz）和动态范围；播放时按 **I** 能看到实际输出方式。
 
@@ -105,8 +113,10 @@
 <details open>
 <summary><b>片库与找片</b></summary>
 
-- **海报墙**：本地文件夹、移动硬盘、NAS、网盘里的电影、剧集和音乐合成一个海报墙，自动下载海报、简介和演员，也能读取本地 NFO 与封面。
+- **海报墙**：本地文件夹、移动硬盘、NAS、网盘里的电影和剧集合成一个海报墙，自动下载海报、简介和演员，也能读取本地 NFO 与封面。
 - 分类、搜索、收藏，按年份、标签、地区、语言筛选，「今晚看什么」随机推荐；片库再大也分批读取、缓存海报。
+- 加文件夹时可以选电影、剧集、动漫、综艺、纪录片、演唱会、家庭视频或自定义，海报墙自动分好栏。（电脑）
+- 不想看到的影片可以隐藏，在「已隐藏的影片」里随时恢复。（电脑）
 - 认错片、没海报时有「需要处理」清单和片库体检，可以重新匹配。
 - 同一部片有 4K、1080p、杜比视界等多个版本时可以自己选，选过的会记住。
 - 续播、追剧连播（每季记住音轨和字幕），自动识别并跳过片头片尾。
@@ -134,6 +144,7 @@
 - 补帧：24 帧补到 48 / 60 帧，可选 RIFE、TensorRT RTX、AMD FRC，兼容 SVP。（Windows · 试验中）
 - 显示器一键优化、按片子类型的画面校准、ICC / 3D LUT 专业校色、2.35:1 宽银幕幕布。（电脑）
 - **A/B 画质对比**和**实时调画面**：两套设置一键来回切或左右分屏，边看边调亮度、色彩和 HDR 映射。（电脑）
+- **画面工坊**：一个单独的窗口，边放边调亮度曲线、曝光、阴影、高光和色彩，每一项都写明调高会怎样；和原画来回切或左右分屏，存成自己的配置，按片子种类和屏幕自动套用。手机上也能调。（电脑）
 
 </details>
 
@@ -153,10 +164,12 @@
 <summary><b>播放、字幕与弹幕</b></summary>
 
 - 蓝光 ISO / BDMV、DVD VIDEO_TS 直接播放，支持原盘菜单（含 BD-J）、章节和多版本原盘。加密盘需自备密钥库。
+- 一张光盘里有好几集的电视剧，按集列出来，点第几集就放第几集。（电脑）
+- 放到一半断线会停在原处，点「重试」从断开的地方接着放，不会误记成看完。（电脑）
 - 侧边播放列表、章节、书签、AB 循环、画中画；粘贴 B 站、YouTube 等链接，用播放器的画质和声音设置来播。（电脑）
 - 外挂字幕自动加载，按简体、繁体、双语、英文偏好选择，双字幕同屏；没字幕时自动在线匹配。
 - AI 把字幕翻译成双语（用你自己的翻译服务，本机 Ollama 也行）；HDR 片里字幕不刺眼。
-- **AI 特效字幕**（实验）：识别画面上的招牌、信件、屏幕文字，生成跟着画面走的翻译特效字幕，可以边看边生成。（电脑）
+- **AI 特效字幕**（实验）：识别画面上的招牌、信件、屏幕文字，生成跟着画面走的翻译特效字幕，能指定人名地名的译法，可以边看边生成。（电脑）
 - 弹幕：样式、过滤词、占屏比例都能调。
 
 </details>
@@ -165,7 +178,7 @@
 <summary><b>电视直播、遥控与多设备</b></summary>
 
 - 导入 M3U / TXT 或订阅直播源，频道墙、多线路检测、EPG 节目单、回看；也能导入 Emby / Jellyfin 的直播频道。
-- 音乐按专辑浏览，显示封面和滚动歌词。
+- **音乐库**：从首页卡片或按 G 打开，按专辑、歌手、歌曲和播放列表找歌；四种样子随时换，能把整个屏幕变成封面来逛；封面和歌词先用歌曲自带的，缺的联网补。（电脑）
 - **手机遥控**：手机扫电脑上的二维码就能选片、换台、调画面和声音（电脑）；手机 App 也能遥控电视版，打字搜索直接推到电视。
 - 实体遥控器、鼠标侧键、键盘按键都能自定义。
 - **语音与助手接口**（实验）：iPhone 一键导入 Siri 快捷指令；也可以用 Home Assistant、脚本或自己的 AI 助手让电脑找片、播放和遥控，见 [接口说明](docs/语音与助手接口.md)。（电脑）
@@ -193,13 +206,13 @@
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.39.1.exe` | [v1.39.1](../../releases/latest) | 安装程序 |
 | Windows 10 / 11 x64 | `VisionMPV_v1.39.1.zip` | [v1.39.1](../../releases/latest) | 便携压缩包，解压即用 |
-| macOS（Apple 芯片） | `VisionMPV_v1.38.29_macOS_arm64.dmg` | [v1.38.29](../../releases/latest) | 已通过苹果公证 |
-| macOS（Intel 芯片） | `VisionMPV_v1.38.29_macOS_x86_64.dmg` | [v1.38.29](../../releases/latest) | 已通过苹果公证 |
-| Android TV | `VisionMPV-AndroidTV-v1.38.21.apk` | [v1.38.21](../../releases/tag/v1.38.21) | 电视大屏版，原生 4K 界面 |
-| Android 手机 / 平板 | `VisionMPV-Android-v1.38.21.apk` | [v1.38.21](../../releases/tag/v1.38.21) | arm64-v8a + armeabi-v7a |
+| macOS（Apple 芯片） | `VisionMPV_v1.38.29_macOS_arm64.dmg` | [v1.38.29](../../releases/tag/v1.38.29) | 已通过苹果公证 |
+| macOS（Intel 芯片） | `VisionMPV_v1.38.29_macOS_x86_64.dmg` | [v1.38.29](../../releases/tag/v1.38.29) | 已通过苹果公证 |
+| Android TV | `VisionMPV-AndroidTV-v1.38.29.apk` | [v1.38.29](../../releases/tag/v1.38.29) | 电视大屏版，原生 4K 界面 |
+| Android 手机 / 平板 | `VisionMPV-Android-v1.38.29.apk` | [v1.38.29](../../releases/tag/v1.38.29) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [加入测试](https://testflight.apple.com/join/upbqMNuP) | 推荐，自动更新；安装方法见下 |
-| Apple TV（tvOS） | `VisionMPV-tvOS-arm64-v1.38.21-b23-unsigned.ipa` | [v1.38.21](../../releases/tag/v1.38.21) | 未签名，需自签 / TrollStore / SideStore |
-| iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.21-unsigned.ipa` | [v1.38.21](../../releases/tag/v1.38.21) | 未签名，需自签 / TrollStore / SideStore |
+| Apple TV（tvOS） | `VisionMPV-tvOS-arm64-v1.38.29-b32-unsigned.ipa` | [v1.38.29](../../releases/tag/v1.38.29) | 未签名，需自签 / TrollStore / SideStore |
+| iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.29-unsigned.ipa` | [v1.38.29](../../releases/tag/v1.38.29) | 未签名，需自签 / TrollStore / SideStore |
 | Xbox | 微软商店 | [视界 MPV](https://apps.microsoft.com/detail/9mz46148jjqs) | 在 Xbox 的微软商店搜索「视界 MPV」安装 |
 | Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | 测试版 AppImage（glibc 2.39+，如 Ubuntu 24.04；需 WebKitGTK 4.1），未在真实桌面验证 |
 
@@ -216,7 +229,7 @@ TestFlight 版有新版本时会自动提示更新。
 ### 各平台说明
 
 - **Windows**：安装版和便携版的设置互不影响。杜比视界电视直出、RTX HDR、ASIO、madVR 只在 Windows 上有。
-- **macOS**：需要 macOS 14 或更新版本；Apple 芯片（M 系列）和 Intel 芯片的 Mac 各有一个安装包，Intel 版暂不含全景声渲染（Omniphony）和多声道虚拟声卡。打开 dmg，把 VisionMPV.app 拖到“应用程序”再打开。暂不支持杜比视界电视直出、RTX HDR、ASIO 和 TrueHD / DTS-HD 源码直通。快捷键里的 Ctrl 多数换成 ⌘（如 ⌘O 打开文件），W、T、K、F 等单键和 Windows 一样。
+- **macOS**：需要 macOS 14 或更新版本；Apple 芯片（M 系列）和 Intel 芯片的 Mac 各有一个安装包，Intel 版暂不含全景声渲染（Omniphony）和多声道虚拟声卡。打开 dmg，把 VisionMPV.app 拖到“应用程序”再打开。Apple 芯片的 Mac 接杜比视界电视、直通 E-AC3 / TrueHD 全景声是实验功能；RTX HDR、madVR、ASIO 和补帧只有 Windows 版有。快捷键里的 Ctrl 多数换成 ⌘（如 ⌘O 打开文件），W、T、K、F 等单键和 Windows 一样。
 - **Android TV / Apple TV**：全程遥控器操作，自动匹配帧率和动态范围，HDMI 声音直通；可以独立当影院用，也能连电脑共用片库。
 - **Android / iOS 手机**：可以单独当播放器用，也可以连上电脑上的视界 MPV，直接看电脑上的海报墙片库，或给电视版当遥控器。
 
@@ -237,8 +250,9 @@ shasum -a 256 ~/Downloads/VisionMPV_v1.38.29_macOS_arm64.dmg
 | 按键 | 功能 | 按键 | 功能 |
 | --- | --- | --- | --- |
 | W | 海报墙 | T | 电视直播 |
-| O | 打开文件 | H | 近期播放 |
+| G | 音乐库 | O | 打开文件 |
 | A | 选音轨 | J | 选字幕 |
+| H | 近期播放 | P | 播放列表 |
 | I | 信息面板 | K | 设置 |
 | F | 全屏 / 窗口 | Ctrl+K（Mac 为 ⌘K） | 在设置里搜索 |
 
@@ -250,11 +264,13 @@ shasum -a 256 ~/Downloads/VisionMPV_v1.38.29_macOS_arm64.dmg
 
 **视界 MPV 内测群：1134179548**（[点击入群](https://qm.qq.com/q/QxBn8Zl2Eu)）
 
-也可以用微信扫码加入内测微信群（二维码 12 月 26 日前有效，过期请先加 QQ 群）：
+**Telegram**：[频道](https://t.me/VisionMPV) 看更新，[群](https://t.me/VisionMPV1) 里交流和反馈。
+
+也可以用微信扫码加入内测微信群（二维码 12 月 31 日前有效，过期请先加 QQ 群）：
 
 <img src="screenshots/wechat-group.png" width="220" alt="视界 MPV 内测微信群二维码">
 
-遇到问题也可以到 [官网反馈页](https://mpv.xiuzhentang.com/feedback.html) 提交；在应用里用「反馈与诊断」导出日志，附上版本、片源类型、显卡和显示设备一起反馈，更容易查清楚。发出前请先看看日志里有没有要隐藏的个人信息。
+遇到问题也可以到 [官网反馈页](https://mpv.xiuzhentang.com/feedback.html) 提交；在应用里点「右键 → 上报问题（上传日志）」最快，会给你一个编号，反馈时报上它。也可以导出日志自己附上。发出前请先看看日志里有没有要隐藏的个人信息。
 
 ## Star History
 
@@ -280,4 +296,4 @@ shasum -a 256 ~/Downloads/VisionMPV_v1.38.29_macOS_arm64.dmg
 
 各组件的许可证与来源随安装包放在 `licenses/`。
 
-本软件只是播放工具，不提供任何影视内容；截图中的海报和画面仅作界面展示，片库内容与直播源由使用者自行配置。Dolby、Dolby Vision、Dolby Atmos 是 Dolby Laboratories 的商标；DTS:X 是 DTS, Inc. 的商标；NVIDIA、RTX 是 NVIDIA Corporation 的商标。本软件与上述公司及 mpv 官方无关。
+本软件只是播放工具，不提供任何影视内容；电脑和手机遥控截图里的影片、专辑、频道都是虚构的，其余截图中的海报和画面仅作界面展示，片库内容与直播源由使用者自行配置。Dolby、Dolby Vision、Dolby Atmos 是 Dolby Laboratories 的商标；DTS:X 是 DTS, Inc. 的商标；NVIDIA、RTX 是 NVIDIA Corporation 的商标。本软件与上述公司及 mpv 官方无关。
