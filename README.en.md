@@ -216,7 +216,7 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 | Android phones / tablets | `VisionMPV-Android-v1.39.2.apk` | [v1.39.2](../../releases/tag/v1.39.2) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [Join the beta](https://testflight.apple.com/join/upbqMNuP) | Recommended, updates automatically; see the steps below |
 | Apple TV (tvOS) | `VisionMPV-tvOS-arm64-v1.39.2-b35-unsigned.ipa` | [v1.39.2](../../releases/tag/v1.39.2) | Unsigned; sign it yourself or use TrollStore / SideStore |
-| iOS (arm64) | `VisionMPV-iOS-arm64-v1.39.1-unsigned.ipa` | [v1.39.1](../../releases/tag/v1.39.1) | Unsigned; sign it yourself or use TrollStore / SideStore |
+| iOS (arm64) | `VisionMPV-iOS-arm64-v1.39.2-unsigned.ipa` | [v1.39.2](../../releases/tag/v1.39.2) | Unsigned; sign it yourself or use TrollStore / SideStore |
 | Xbox | Microsoft Store | [视界 MPV](https://apps.microsoft.com/detail/9mz46148jjqs) | Search for “视界 MPV” (VisionMPV) in the Microsoft Store on your Xbox |
 | Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | Test build, AppImage (glibc 2.39+, e.g. Ubuntu 24.04; needs WebKitGTK 4.1), not verified on a real desktop |
 

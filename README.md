@@ -212,7 +212,7 @@
 | Android 手机 / 平板 | `VisionMPV-Android-v1.39.2.apk` | [v1.39.2](../../releases/tag/v1.39.2) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [加入测试](https://testflight.apple.com/join/upbqMNuP) | 推荐，自动更新；安装方法见下 |
 | Apple TV（tvOS） | `VisionMPV-tvOS-arm64-v1.39.2-b35-unsigned.ipa` | [v1.39.2](../../releases/tag/v1.39.2) | 未签名，需自签 / TrollStore / SideStore |
-| iOS（arm64） | `VisionMPV-iOS-arm64-v1.39.1-unsigned.ipa` | [v1.39.1](../../releases/tag/v1.39.1) | 未签名，需自签 / TrollStore / SideStore |
+| iOS（arm64） | `VisionMPV-iOS-arm64-v1.39.2-unsigned.ipa` | [v1.39.2](../../releases/tag/v1.39.2) | 未签名，需自签 / TrollStore / SideStore |
 | Xbox | 微软商店 | [视界 MPV](https://apps.microsoft.com/detail/9mz46148jjqs) | 在 Xbox 的微软商店搜索「视界 MPV」安装 |
 | Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | 测试版 AppImage（glibc 2.39+，如 Ubuntu 24.04；需 WebKitGTK 4.1），未在真实桌面验证 |
 
