@@ -28,7 +28,7 @@ Dolby Vision · HDR · Dolby Atmos · Poster wall · Cloud drives / NAS / media 
 
 VisionMPV is a home-theater player built on mpv, and it is **free to use**. It runs on computers, TVs and phones: **Windows, macOS (Apple silicon / Intel), Android TV, Apple TV, iPhone / iPad and Android phones / tablets**, and Xbox through the Microsoft Store. It turns the films at home into a poster wall and plays them with the best picture and sound your setup allows; drive it with a remote, keyboard and mouse, or your phone. Every platform shares one version number and keeps getting updates.
 
-> Current release: **v1.39.2** (Windows; see [Download](#download) for macOS and the phone and TV apps). This repository only publishes the app's introduction and installers; the source code is planned to be tidied up and uploaded later. No open-source license is attached yet; how the software and its assets may be used is subject to the author's later statement.
+> Current release: **v1.39.2** (Windows, macOS; see [Download](#download) for the phone and TV apps). This repository only publishes the app's introduction and installers; the source code is planned to be tidied up and uploaded later. No open-source license is attached yet; how the software and its assets may be used is subject to the author's later statement.
 >
 > The interface is available in Simplified Chinese, Traditional Chinese and English. Some online services it works with (certain cloud drives, subtitle sites and danmaku sources) are mainly used in mainland China.
 
@@ -210,8 +210,8 @@ Download from [Releases](../../releases), or from the website <https://mpv.xiuzh
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.39.2.exe` | [v1.39.2](../../releases/latest) | Installer |
 | Windows 10 / 11 x64 | `VisionMPV_v1.39.2.zip` | [v1.39.2](../../releases/latest) | Portable zip, unzip and run |
-| macOS (Apple silicon) | `VisionMPV_v1.39.1_macOS_arm64.dmg` | [v1.39.1](../../releases/tag/v1.39.1) | Notarized by Apple |
-| macOS (Intel) | `VisionMPV_v1.39.1_macOS_x86_64.dmg` | [v1.39.1](../../releases/tag/v1.39.1) | Notarized by Apple |
+| macOS (Apple silicon) | `VisionMPV_v1.39.2_macOS_arm64.dmg` | [v1.39.2](../../releases/latest) | Notarized by Apple |
+| macOS (Intel) | `VisionMPV_v1.39.2_macOS_x86_64.dmg` | [v1.39.2](../../releases/latest) | Notarized by Apple |
 | Android TV | `VisionMPV-AndroidTV-v1.39.2.apk` | [v1.39.2](../../releases/tag/v1.39.2) | Big-screen TV app with a native 4K interface |
 | Android phones / tablets | `VisionMPV-Android-v1.39.2.apk` | [v1.39.2](../../releases/tag/v1.39.2) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [Join the beta](https://testflight.apple.com/join/upbqMNuP) | Recommended, updates automatically; see the steps below |
@@ -257,7 +257,7 @@ Get-FileHash .\VisionMPV_Setup_v1.39.2.exe -Algorithm SHA256
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.39.1_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.39.2_macOS_arm64.dmg
 ```
 
 ## Common keys (PC)
