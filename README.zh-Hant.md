@@ -208,11 +208,11 @@
 | Windows 10 / 11 x64 | `VisionMPV_v1.39.1.zip` | [v1.39.1](../../releases/latest) | 可攜壓縮檔，解壓即用 |
 | macOS（Apple 晶片） | `VisionMPV_v1.38.29_macOS_arm64.dmg` | [v1.38.29](../../releases/tag/v1.38.29) | 已通過 Apple 公證 |
 | macOS（Intel 晶片） | `VisionMPV_v1.38.29_macOS_x86_64.dmg` | [v1.38.29](../../releases/tag/v1.38.29) | 已通過 Apple 公證 |
-| Android TV | `VisionMPV-AndroidTV-v1.38.29.apk` | [v1.38.29](../../releases/tag/v1.38.29) | 電視大螢幕版，原生 4K 介面 |
-| Android 手機 / 平板 | `VisionMPV-Android-v1.38.29.apk` | [v1.38.29](../../releases/tag/v1.38.29) | arm64-v8a + armeabi-v7a |
+| Android TV | `VisionMPV-AndroidTV-v1.39.1.apk` | [v1.39.1](../../releases/tag/v1.39.1) | 電視大螢幕版，原生 4K 介面 |
+| Android 手機 / 平板 | `VisionMPV-Android-v1.39.1.apk` | [v1.39.1](../../releases/tag/v1.39.1) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [加入測試](https://testflight.apple.com/join/upbqMNuP) | 推薦，自動更新；安裝方法見下 |
-| Apple TV（tvOS） | `VisionMPV-tvOS-arm64-v1.38.29-b32-unsigned.ipa` | [v1.38.29](../../releases/tag/v1.38.29) | 未簽名，需自簽 / TrollStore / SideStore |
-| iOS（arm64） | `VisionMPV-iOS-arm64-v1.38.29-unsigned.ipa` | [v1.38.29](../../releases/tag/v1.38.29) | 未簽名，需自簽 / TrollStore / SideStore |
+| Apple TV（tvOS） | `VisionMPV-tvOS-arm64-v1.39.1-b34-unsigned.ipa` | [v1.39.1](../../releases/tag/v1.39.1) | 未簽名，需自簽 / TrollStore / SideStore |
+| iOS（arm64） | `VisionMPV-iOS-arm64-v1.39.1-unsigned.ipa` | [v1.39.1](../../releases/tag/v1.39.1) | 未簽名，需自簽 / TrollStore / SideStore |
 | Xbox | 微軟商店 | [視界 MPV](https://apps.microsoft.com/detail/9mz46148jjqs) | 在 Xbox 的微軟商店搜尋「視界 MPV」安裝 |
 | Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | 測試版 AppImage（glibc 2.39+，如 Ubuntu 24.04；需 WebKitGTK 4.1），未在真實桌面驗證 |
 
