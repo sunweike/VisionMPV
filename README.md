@@ -28,7 +28,7 @@
 
 视界 MPV 是基于 mpv 的家庭影院播放器，**免费使用**。电脑、电视、手机都能装：**Windows、macOS（Apple 芯片 / Intel）、Android TV、Apple TV、iPhone / iPad、Android 手机 / 平板**，Xbox 版已在微软商店上线。家里的片子自动整理成海报墙，再用最好的画面和声音放出来；遥控器、键鼠、手机都能操作，各平台跟着同一个版本号持续更新。
 
-> 当前发布版本：**v1.39.2**（Windows、macOS；手机和电视版见 [下载](#下载)）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
+> 当前发布版本：**v1.39.2**（Windows；macOS、手机和电视版见 [下载](#下载)）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
 
 ## 亮点
 
@@ -99,7 +99,7 @@
 </table>
 
 - **双层杜比视界（Profile 7 FEL / MEL）本机软合成**：视界 CB1 杜比影院引擎重建增强层，保留 L2 / L8 动态元数据，按 L5 信息去黑边。Windows、macOS、Android TV、Apple TV 都能用。
-- **单层杜比视界（Profile 5 / 8）直通**：电视版把原生杜比视界信号交给电视；Windows 上用 NVIDIA 显卡（AMD、Intel 为实验功能）连杜比视界电视也能直出，电视进入杜比模式。
+- **单层杜比视界（Profile 5 / 8）直通**：电视版把原生杜比视界信号交给电视；Windows 上用 NVIDIA 显卡（部分 AMD 显卡为实验功能）连杜比视界电视也能直出，电视进入杜比模式。
 - Apple 芯片的 Mac 接杜比视界电视时，也能让电视进入杜比视界（实验功能，要看电视和连接方式）。
 - 其他情况按屏幕能力换算成 HDR10 或普通画面，不黑屏；HDR10、HDR10+、HLG 都能播，普通片可用 RTX HDR（Windows · RTX 显卡）或 CB1 转成 HDR。
 - 按片源自动切换刷新率（23.976 / 24 / 50 / 59.94 / 60 Hz）和动态范围；播放时按 **I** 能看到实际输出方式。
@@ -206,12 +206,12 @@
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.39.2.exe` | [v1.39.2](../../releases/latest) | 安装程序 |
 | Windows 10 / 11 x64 | `VisionMPV_v1.39.2.zip` | [v1.39.2](../../releases/latest) | 便携压缩包，解压即用 |
-| macOS（Apple 芯片） | `VisionMPV_v1.39.1_macOS_arm64.dmg` | [v1.39.1](../../releases/latest) | 已通过苹果公证 |
-| macOS（Intel 芯片） | `VisionMPV_v1.39.1_macOS_x86_64.dmg` | [v1.39.1](../../releases/latest) | 已通过苹果公证 |
-| Android TV | `VisionMPV-AndroidTV-v1.39.1.apk` | [v1.39.1](../../releases/tag/v1.39.1) | 电视大屏版，原生 4K 界面 |
-| Android 手机 / 平板 | `VisionMPV-Android-v1.39.1.apk` | [v1.39.1](../../releases/tag/v1.39.1) | arm64-v8a + armeabi-v7a |
+| macOS（Apple 芯片） | `VisionMPV_v1.39.1_macOS_arm64.dmg` | [v1.39.1](../../releases/tag/v1.39.1) | 已通过苹果公证 |
+| macOS（Intel 芯片） | `VisionMPV_v1.39.1_macOS_x86_64.dmg` | [v1.39.1](../../releases/tag/v1.39.1) | 已通过苹果公证 |
+| Android TV | `VisionMPV-AndroidTV-v1.39.2.apk` | [v1.39.2](../../releases/tag/v1.39.2) | 电视大屏版，原生 4K 界面 |
+| Android 手机 / 平板 | `VisionMPV-Android-v1.39.2.apk` | [v1.39.2](../../releases/tag/v1.39.2) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [加入测试](https://testflight.apple.com/join/upbqMNuP) | 推荐，自动更新；安装方法见下 |
-| Apple TV（tvOS） | `VisionMPV-tvOS-arm64-v1.39.1-b34-unsigned.ipa` | [v1.39.1](../../releases/tag/v1.39.1) | 未签名，需自签 / TrollStore / SideStore |
+| Apple TV（tvOS） | `VisionMPV-tvOS-arm64-v1.39.2-b35-unsigned.ipa` | [v1.39.2](../../releases/tag/v1.39.2) | 未签名，需自签 / TrollStore / SideStore |
 | iOS（arm64） | `VisionMPV-iOS-arm64-v1.39.1-unsigned.ipa` | [v1.39.1](../../releases/tag/v1.39.1) | 未签名，需自签 / TrollStore / SideStore |
 | Xbox | 微软商店 | [视界 MPV](https://apps.microsoft.com/detail/9mz46148jjqs) | 在 Xbox 的微软商店搜索「视界 MPV」安装 |
 | Linux x86_64 | `VisionMPV_v1.38.15_Linux_x86_64.AppImage` | [v1.38.15](../../releases/tag/v1.38.15) | 测试版 AppImage（glibc 2.39+，如 Ubuntu 24.04；需 WebKitGTK 4.1），未在真实桌面验证 |
