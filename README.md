@@ -28,7 +28,7 @@
 
 视界 MPV 是基于 mpv 的家庭影院播放器，**免费使用**。电脑、电视、手机都能装：**Windows、macOS（Apple 芯片 / Intel）、Android TV、Apple TV、iPhone / iPad、Android 手机 / 平板**，Xbox 版已在微软商店上线。家里的片子自动整理成海报墙，再用最好的画面和声音放出来；遥控器、键鼠、手机都能操作，各平台跟着同一个版本号持续更新。
 
-> 当前发布版本：**v1.39.3**（Windows、macOS v1.39.2；手机和电视版见 [下载](#下载)）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
+> 当前发布版本：**v1.39.3**（Windows、macOS；手机和电视版见 [下载](#下载)）。本仓库只发布应用介绍和安装包，源码计划后续整理上传。暂未附开源许可证，软件及素材的使用权限以作者后续说明为准。
 
 ## 亮点
 
@@ -211,8 +211,8 @@
 | --- | --- | --- | --- |
 | Windows 10 / 11 x64 | `VisionMPV_Setup_v1.39.3.exe` | [v1.39.3](../../releases/latest) | 安装程序 |
 | Windows 10 / 11 x64 | `VisionMPV_v1.39.3.zip` | [v1.39.3](../../releases/latest) | 便携压缩包，解压即用 |
-| macOS（Apple 芯片） | `VisionMPV_v1.39.2_macOS_arm64.dmg` | [v1.39.2](../../releases/tag/v1.39.2) | 已通过苹果公证 |
-| macOS（Intel 芯片） | `VisionMPV_v1.39.2_macOS_x86_64.dmg` | [v1.39.2](../../releases/tag/v1.39.2) | 已通过苹果公证 |
+| macOS（Apple 芯片） | `VisionMPV_v1.39.3_macOS_arm64.dmg` | [v1.39.3](../../releases/latest) | 已通过苹果公证 |
+| macOS（Intel 芯片） | `VisionMPV_v1.39.3_macOS_x86_64.dmg` | [v1.39.3](../../releases/latest) | 已通过苹果公证 |
 | Android TV | `VisionMPV-AndroidTV-v1.39.3.apk` | [v1.39.3](../../releases/tag/v1.39.3) | 电视大屏版，原生 4K 界面 |
 | Android 手机 / 平板 | `VisionMPV-Android-v1.39.3.apk` | [v1.39.3](../../releases/tag/v1.39.3) | arm64-v8a + armeabi-v7a |
 | Apple TV / iPhone / iPad | TestFlight | [加入测试](https://testflight.apple.com/join/upbqMNuP) | 推荐，自动更新；安装方法见下 |
@@ -247,7 +247,7 @@ Get-FileHash .\VisionMPV_Setup_v1.39.3.exe -Algorithm SHA256
 ```
 
 ```bash
-shasum -a 256 ~/Downloads/VisionMPV_v1.39.2_macOS_arm64.dmg
+shasum -a 256 ~/Downloads/VisionMPV_v1.39.3_macOS_arm64.dmg
 ```
 
 ## 常用按键（电脑版）
