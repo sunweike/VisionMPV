@@ -1,0 +1,93 @@
+# Makes the image for Intel/AMD and ARM from the programs in the release v<version> and pushes it to
+# ghcr.io/sunweike/visionmpv-server and to Docker Hub, under the name in docker/docker-compose.yml.
+# Login of Docker Hub: Settings > Environments > DOCKERHUB_USERNAME, secrets DOCKERHUB_USERNAME and
+# DOCKERHUB_TOKEN (an access token that may read and write).
+# By hand only: Actions > docker-image > Run workflow.
+name: docker-image
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 版本号，例如 1.39.8
+        required: true
+      latest:
+        description: 同时设为 latest 和 1.39 这样的短版本
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+  packages: write
+
+concurrency: docker-image
+
+jobs:
+  image:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    environment: DOCKERHUB_USERNAME # the secrets of Docker Hub are in it
+    env:
+      VERSION: ${{ inputs.version }}
+      LATEST: ${{ inputs.latest }}
+      IMAGE: ghcr.io/sunweike/visionmpv-server
+      GH_TOKEN: ${{ github.token }}
+    defaults:
+      run:
+        shell: bash # with pipefail
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: The programs of the release, checked against docker/SHA256SUMS
+        run: |
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          gh release download "v$VERSION" --pattern "VisionMPV-Server-$VERSION-linux-*.tar.gz" --dir "$RUNNER_TEMP/programs"
+          sh docker/build.sh "$VERSION" "$RUNNER_TEMP/programs"
+      - name: Log in
+        env:
+          HUB_USER: ${{ secrets.DOCKERHUB_USERNAME }}
+          HUB_TOKEN: ${{ secrets.DOCKERHUB_TOKEN }}
+        run: |
+          printf %s "$GH_TOKEN" | docker login ghcr.io -u "$GITHUB_ACTOR" --password-stdin
+          if [ -z "$HUB_USER" ] || [ -z "$HUB_TOKEN" ]; then
+            echo "::error::没有取到 Docker Hub 的登录名或令牌。请看 Settings › Environments › DOCKERHUB_USERNAME 里有没有 DOCKERHUB_USERNAME 和 DOCKERHUB_TOKEN 两个密钥"
+            exit 1
+          fi
+          hub="$(sed -n 's/^ *image: \([^: ]*\):latest.*/\1/p' docker/docker-compose.yml)"
+          if [ "$HUB_USER" != "${hub%%/*}" ]; then
+            echo "::error::环境 DOCKERHUB_USERNAME 里的登录名，和 docker/docker-compose.yml 里镜像地址的用户不一致"
+            exit 1
+          fi
+          printf %s "$HUB_TOKEN" | docker login -u "$HUB_USER" --password-stdin
+          tags="$VERSION v$VERSION"
+          if [ "$LATEST" = true ]; then tags="latest $tags ${VERSION%.*}"; fi
+          for image in "$IMAGE" "docker.io/$hub"; do
+            for tag in $tags; do echo "$image:$tag"; done
+          done > "$RUNNER_TEMP/names"
+      - uses: docker/setup-qemu-action@c7c53464625b32c7a7e944ae62b3e17d2b600130 # v3
+        with:
+          platforms: arm64
+      - uses: docker/setup-buildx-action@8d2750c68a42422c14e847fe6c8ac0403b4cbd6f # v3
+      - name: Build and push
+        run: |
+          names=()
+          while read -r name; do names+=(-t "$name"); done < "$RUNNER_TEMP/names"
+          docker buildx build docker --platform linux/amd64,linux/arm64 --build-arg "VERSION=$VERSION" "${names[@]}" --push
+      - name: The same image for both processors everywhere
+        run: |
+          while read -r name; do
+            docker buildx imagetools inspect "$name" --format '{{json .Manifest}}' < /dev/null
+          done < "$RUNNER_TEMP/names" > "$RUNNER_TEMP/indexes"
+          python3 - "$RUNNER_TEMP/indexes" <<'EOF'
+          import json, sys
+          text, found = open(sys.argv[1]).read().strip(), set()
+          while text:
+              index, end = json.JSONDecoder().raw_decode(text)
+              text = text[end:].strip()
+              platforms = sorted(f"{p['os']}/{p['architecture']}" for p in (m.get("platform", {"os": "unknown"}) for m in index["manifests"]) if p["os"] != "unknown")
+              print(index["digest"], *platforms)
+              if platforms != ["linux/amd64", "linux/arm64"]:
+                  sys.exit("::error::镜像的架构不对")
+              found.add(index["digest"])
+          if len(found) != 1:
+              sys.exit("::error::几个地址上不是同一个镜像")
+          EOF

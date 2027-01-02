@@ -1,0 +1,28 @@
+# 视界 MPV 服务端。要改的只有「改成你自己的」那两行。
+# 装好后用浏览器打开 http://NAS的IP:17889/center
+services:
+  visionmpv:
+    image: 321382885/visionmpv-server:latest # 下载不动就换成 ghcr.io/sunweike/visionmpv-server:latest
+    container_name: visionmpv
+    restart: unless-stopped
+    ports:
+      - "17889:17889" # 左边可以换；用 17889 时电视能自动找到
+    volumes:
+      - ./config:/data/config # 改成你自己的：放设置的文件夹。里面有网盘登录信息，不要分享
+      - ./media:/media # 改成你自己的：放片子的文件夹。只看不改就在最后加 :ro
+    environment:
+      TZ: Asia/Shanghai
+      PUID: "1000" # 用哪个用户读写文件，在 NAS 的命令行里输入 id 用户名 可以查到
+      PGID: "100"
+      # 在外面也用时填你的域名，填了以它为准；不填就在网页里设
+      # VISION_PUBLIC_BASE_URL: https://nas.example.com
+    healthcheck:
+      test: ["CMD-SHELL", "wget -q -T 4 -O /dev/null http://127.0.0.1:17889/api/v1/health || exit 1"]
+      interval: 30s
+      timeout: 5s
+      start_period: 30s
+      retries: 3
+    logging:
+      options:
+        max-size: 10m
+        max-file: "3"

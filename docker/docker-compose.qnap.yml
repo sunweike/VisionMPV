@@ -1,0 +1,20 @@
+# 视界 MPV 服务端，威联通用。
+# 装好后用浏览器打开 http://NAS的IP:17889/center
+services:
+  visionmpv:
+    image: 321382885/visionmpv-server:latest # 下载不动就换成 ghcr.io/sunweike/visionmpv-server:latest
+    container_name: visionmpv
+    restart: unless-stopped
+    ports:
+      - "17889:17889"
+    volumes:
+      - /share/Container/visionmpv:/data/config # 放设置，不用改
+      - /share/Multimedia:/media # 放片子的共享文件夹，不叫 Multimedia 就改成你的名字
+    environment:
+      TZ: Asia/Shanghai
+      PUID: "1000"
+      PGID: "100"
+    logging:
+      options:
+        max-size: 10m
+        max-file: "3"
